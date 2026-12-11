@@ -23,6 +23,12 @@
           "name": "Ralsei Splat",
           "audio": "sounds/ralsei-splat-mxihv3w1.mp3",
           "icon": "icons/ralsei-splat-mxihv3w1.png"
+        },
+        {
+          "id": "weird-route-mxii1cdh",
+          "name": "Weird Route",
+          "audio": "sounds/weird-route-mxii1cdh.mp3",
+          "icon": "symbol:waveform"
         }
       ]
     }
