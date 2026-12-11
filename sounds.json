@@ -35,6 +35,12 @@
           "name": "Pirate Gaster",
           "audio": "sounds/pirate-gaster-mxiikz94.mp3",
           "icon": "icons/pirate-gaster-mxiikz94.png"
+        },
+        {
+          "id": "gaster-song-mxiinb5s",
+          "name": "Gaster Song",
+          "audio": "sounds/gaster-song-mxiinb5s.mp3",
+          "icon": "icons/gaster-song-mxiinb5s.png"
         }
       ]
     }
