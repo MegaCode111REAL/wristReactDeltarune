@@ -11,6 +11,12 @@
           "name": "Explosion",
           "audio": "sounds/explosion-mxihqogh.mp3",
           "icon": "icons/explosion-mxihqogh.png"
+        },
+        {
+          "id": "tenna-talk-mxihrrhi",
+          "name": "Tenna talk",
+          "audio": "sounds/tenna-talk-mxihrrhi.mp3",
+          "icon": "icons/tenna-talk-mxihrrhi.png"
         }
       ]
     }
