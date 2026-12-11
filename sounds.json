@@ -29,6 +29,12 @@
           "name": "Weird Route",
           "audio": "sounds/weird-route-mxii5hyo.mp3",
           "icon": "icons/weird-route-mxii5hyo.png"
+        },
+        {
+          "id": "pirate-gaster-mxiic9fl",
+          "name": "Pirate Gaster",
+          "audio": "sounds/pirate-gaster-mxiic9fl.mp3",
+          "icon": "icons/pirate-gaster-mxiic9fl.png"
         }
       ]
     }
