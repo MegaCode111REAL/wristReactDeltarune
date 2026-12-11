@@ -17,6 +17,12 @@
           "name": "Tenna talk",
           "audio": "sounds/tenna-talk-mxihrrhi.mp3",
           "icon": "icons/tenna-talk-mxihrrhi.png"
+        },
+        {
+          "id": "ralsei-splat-mxihv3w1",
+          "name": "Ralsei Splat",
+          "audio": "sounds/ralsei-splat-mxihv3w1.mp3",
+          "icon": "icons/ralsei-splat-mxihv3w1.png"
         }
       ]
     }
